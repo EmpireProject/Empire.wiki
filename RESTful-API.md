@@ -428,7 +428,23 @@ curl --insecure -i -H "Content-Type: application/json" https://localhost:1337/ap
 **Response**:
 ```json
 {
+  "msg": "listener 'testing' successfully started.",
   "success": true
+}
+```
+
+#### Failure Example
+
+**Request**:
+```bash
+curl --insecure -i -H "Content-Type: application/json" https://localhost:1337/api/listeners?token=ks23jlvdki4fj1j23w39h0h0xcuwjrqilocxd6b5 -X POST -d '{"Name":"testing"}'
+```
+
+**Response**:
+```json
+{
+  "msg": "Error starting listener on port 8080, port likely already in use.",
+  "success": false
 }
 ```
 
