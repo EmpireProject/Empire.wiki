@@ -161,6 +161,11 @@ curl --insecure -i https://localhost:1337/api/config?token=ks23jlvdki4fj1j23w39h
 
 ## Admin Functionality
 
+* [Get Session Token](#get-session-token)
+* [Get Permanent Session Token](#get-permanent-session-token)
+* [Restart the RESTful API Server](#restart-the-restful-api-server)
+* [Shutdown the RESTful API Server](#shutdown-the-restful-api-server)
+
 ### Get Session Token
 
 #### Handler
@@ -251,6 +256,13 @@ curl --insecure -i https://localhost:1337/api/admin/shutdown?token=ks23jlvdki4fj
 
 
 ## Listeners
+
+* [Get Current Listeners](#get-current-listeners)
+* [Get Listener by Name](#get-listener-by-name)
+* [Get Current Listener Options](#get-current-listener-options)
+* [Create a Listener](#create-a-listener)
+* [Kill a Listener](#kill-a-listener)
+* [Kill All Listeners](#kill-all-listeners)
 
 ### Get Current Listeners
 
@@ -507,6 +519,10 @@ curl --insecure -i https://localhost:1337/api/listeners/all?token=ks23jlvdki4fj1
 
 ## Stagers
 
+* [Get Current Stagers](#get-current-stagers)
+* [Get Stager by Name](#get-stager-by-name)
+* [Generate Stager](#generate-stager)
+
 ### Get Current Stagers
 
 #### Handler
@@ -707,6 +723,20 @@ curl --insecure -i -H "Content-Type: application/json" https://localhost:1337/ap
 
 
 ## Agents
+
+* [Get Current Agents](#get-current-agents)
+* [Get Stale Agents](#get-stale-agents)
+* [Remove Stale Agents](#remove-stale-agents)
+* [Remove Agent](#remove-agent)
+* [Task an Agent to run a Shell Command](#task-an-agent-to-run-a-shell-command)
+* [Task all Agents to run a Shell Command](#task-all-agents-to-run-a-shell-command)
+* [Get Agent Results](#get-agent-results)
+* [Delete Agent Results](#delete-agent-results)
+* [Delete All Agent Results](#delete-all-agent-results)
+* [Clear Queued Agent Tasking](#clear-queued-agent-tasking)
+* [Rename an Agent](#rename-an-agent)
+* [Kill an Agent](#kill-an-agent)
+* [Kill all Agents](#kill-all-agents)
 
 ### Get Current Agents
 
@@ -1131,6 +1161,11 @@ curl --insecure -i -H "Content-Type: application/json" https://localhost:1337/ap
 
 ## Modules
 
+* [Get Current Modules](#get-current-modules)
+* [Get Module by Name](#get-module-by-name)
+* [Search for Module](#search-for-module)
+* [Execute a Module](#execute-a-module)
+
 ### Get Current Modules
 
 #### Handler
@@ -1343,6 +1378,11 @@ curl --insecure -i https://localhost:1337/api/creds?token=ks23jlvdki4fj1j23w39h0
 ```
 
 ## Reporting
+
+* [Get All Logged Events](#get-all-logged-events)
+* [Get Agent Logged Events](#get-agent-logged-events)
+* [Get Logged Events of Specific Type](#get-logged-events-of-specific-type)
+* [Get Logged Events w/ Specific Msg](#get-logged-events-w-specific-msg)
 
 ### Get All Logged Events
 
