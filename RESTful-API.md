@@ -227,7 +227,7 @@ curl --insecure -i https://localhost:1337/api/admin/restart?token=ks23jlvdki4fj1
 
 **Request**:
 ```bash
-curl --insecure -i https://localhost:1337/api/admin/restart?token=ks23jlvdki4fj1j23w39h0h0xcuwjrqilocxd6b5
+curl --insecure -i https://localhost:1337/api/admin/shutdown?token=ks23jlvdki4fj1j23w39h0h0xcuwjrqilocxd6b5
 ```
 
 **Response**:
@@ -283,8 +283,8 @@ curl --insecure -i https://localhost:1337/api/listeners?token=ks23jlvdki4fj1j23w
 
 #### Handler
 
-* **Handler** : GET /api/listeners/<listener_name>
-* Description : Returns the listener specifed by the name/id <listener_name>.
+* **Handler** : GET /api/listeners/LISTENER_NAME
+* Description : Returns the listener specifed by the name/id LISTENER_NAME.
 * No parameters
 
 #### Example
@@ -436,8 +436,8 @@ curl --insecure -i -H "Content-Type: application/json" https://localhost:1337/ap
 
 #### Handler
 
-* **Handler** : DELETE /api/listeners/<listener_name>
-* Description : Kills the listener specifed by the name/id <listener_name>.
+* **Handler** : DELETE /api/listeners/LISTENER_NAME
+* Description : Kills the listener specifed by the name/id LISTENER_NAME.
 * No parameters
 
 #### Example
@@ -549,8 +549,8 @@ curl --insecure -i https://localhost:1337/api/stagers?token=ks23jlvdki4fj1j23w39
 
 #### Handler
 
-* **Handler** : GET /api/stagers/<stager_name>
-* Description : Returns the Empire stager specified by <stager_name>.
+* **Handler** : GET /api/stagers/STAGER_NAME
+* Description : Returns the Empire stager specified by STAGER_NAME.
 * No parameters
 
 #### Example
@@ -820,8 +820,8 @@ curl --insecure -i https://localhost:1337/api/agents/stale?token=ks23jlvdki4fj1j
 
 #### Handler
 
-* **Handler** : GET /api/agents/<agent_name>
-* Description : Returns the agent specifed by <agent_name>.
+* **Handler** : GET /api/agents/AGENT_NAME
+* Description : Returns the agent specifed by AGENT_NAME.
 * No parameters
 
 #### Example
@@ -876,8 +876,8 @@ curl --insecure -i https://localhost:1337/api/agents/XMY2H2ZPFWNPGEAP?token=ks23
 
 #### Handler
 
-* **Handler** : DELETE /api/agents/<agent_name>
-* Description : Removes the agent specifed by <agent_name> (doesn't kill first).
+* **Handler** : DELETE /api/agents/AGENT_NAME
+* Description : Removes the agent specifed by AGENT_NAME (doesn't kill first).
 * No parameters
 
 #### Example
@@ -898,8 +898,8 @@ curl --insecure -i https://localhost:1337/api/agents/XMY2H2ZPFWNPGEAP?token=ks23
 
 #### Handler
 
-* **Handler** : POST /api/agents/<agent_name>/shell
-* Description : Tasks the agent specifed by <agent_name> to run the given shell command.
+* **Handler** : POST /api/agents/AGENT_NAME/shell
+* Description : Tasks the agent specifed by AGENT_NAME to run the given shell command.
 * Parameters :
   * command  : the shell command to task the agent to run (required)
 
@@ -944,8 +944,8 @@ curl --insecure -i -H "Content-Type: application/json" https://localhost:1337/ap
 
 #### Handler
 
-* **Handler** : GET /api/agents/<agent_name>/results
-* Description : Retrieves results for the agent specifed by <agent_name>.
+* **Handler** : GET /api/agents/AGENT_NAME/results
+* Description : Retrieves results for the agent specifed by AGENT_NAME.
 * No parameters
 
 #### Example
@@ -971,8 +971,8 @@ curl --insecure -i -H "Content-Type: application/json" https://localhost:1337/ap
 
 #### Handler
 
-* **Handler** : DELETE /api/agents/<agent_name>/results
-* Description : Deletes the result buffer for the agent specifed by <agent_name>.
+* **Handler** : DELETE /api/agents/AGENT_NAME/results
+* Description : Deletes the result buffer for the agent specifed by AGENT_NAME.
 * No parameters
 
 #### Example
@@ -1015,8 +1015,8 @@ curl --insecure -i -H "Content-Type: application/json" https://localhost:1337/ap
 
 #### Handler
 
-* **Handler** : POST/GET /api/agents/<agent_name>/clear
-* Description : Clears the queued taskings for the agent specified by <agent_name>.
+* **Handler** : POST/GET /api/agents/AGENT_NAME/clear
+* Description : Clears the queued taskings for the agent specified by AGENT_NAME.
 * No parameters
 
 #### Example
@@ -1037,8 +1037,8 @@ curl --insecure -i -H "Content-Type: application/json" https://localhost:1337/ap
 
 #### Handler
 
-* **Handler** : POST/GET /api/agents/<agent_name>/rename
-* Description : Renames the agent specified by <agent_name>.
+* **Handler** : POST/GET /api/agents/AGENT_NAME/rename
+* Description : Renames the agent specified by AGENT_NAME.
 * Parameters :
   * newname  : the name to rename the specified agent to (required)
 
@@ -1060,8 +1060,8 @@ curl --insecure -i -H "Content-Type: application/json" https://localhost:1337/ap
 
 #### Handler
 
-* **Handler** : POST/GET /api/agents/<agent_name>/kill
-* Description : Tasks the agent specified by <agent_name> to exit.
+* **Handler** : POST/GET /api/agents/AGENT_NAME/kill
+* Description : Tasks the agent specified by AGENT_NAME to exit.
 * No parameters
 
 #### Example
@@ -1160,8 +1160,8 @@ curl --insecure -i https://localhost:1337/api/modules?token=ks23jlvdki4fj1j23w39
 
 #### Handler
 
-* **Handler** : GET /api/modules/<module_name>
-* Description : Returns the module specified by <module_name>.
+* **Handler** : GET /api/modules/MODULE_NAME
+* Description : Returns the module specified by MODULE_NAME.
 * No parameters
 
 #### Example
@@ -1255,7 +1255,7 @@ curl --insecure -i -H "Content-Type: application/json"  https://localhost:1337/a
 
 #### Handler
 
-* **Handler** : POST /api/modules/<module_name>
+* **Handler** : POST /api/modules/MODULE_NAME
 * Description : Tasks an 
 * Parameters (none required) :
   * Agent    : the agent to task the module for (or all). Required.
@@ -1351,8 +1351,8 @@ curl --insecure -i https://localhost:1337/api/reporting?token=ks23jlvdki4fj1j23w
 
 #### Handler
 
-* **Handler** : GET /api/reporting/agent/<agent_name>
-* Description : Returns the events for a specified <agent_name>.
+* **Handler** : GET /api/reporting/agent/AGENT_NAME
+* Description : Returns the events for a specified AGENT_NAME
 * No parameters
 
 #### Example
@@ -1382,8 +1382,8 @@ curl --insecure -i https://localhost:1337/api/reporting/agent/initial?token=ks23
 
 #### Handler
 
-* **Handler** : GET /api/reporting/type/<msg_type>
-* Description : Returns the events of a specified <msg_type> (checkin, task, result).
+* **Handler** : GET /api/reporting/type/MSG_TYPE
+* Description : Returns the events of a specified MSG_TYPE (checkin, task, result).
 * No parameters
 
 #### Example
@@ -1420,8 +1420,8 @@ curl --insecure -i https://localhost:1337/api/reporting/type/checkin?token=ks23j
 
 #### Handler
 
-* **Handler** : GET /api/reporting/msg/<msg_type>
-* Description : Returns the events matching a specific message.
+* **Handler** : GET /api/reporting/msg/MSG
+* Description : Returns the events matching a specific MSG.
 * No parameters
 
 #### Example
