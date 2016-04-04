@@ -1,6 +1,6 @@
 Empire 1.5.0 introduced a RESTful API that allows for scripting and control of Empire through HTTP JSON requests.
 
-This API and documentation are based on the excellent example set by the [BeEF Project](https://github.com/beefproject/beef/wiki/BeEF-RESTful-API). All credit to [Nibbler](https://github.com/Nbblrr) and the BeEF community for the examples to draw on.
+This API and documentation are based on the excellent example set by the [BeEF Project](https://github.com/beefproject/beef/wiki/BeEF-RESTful-API). All credit to [@antisnatchor](https://github.com/antisnatchor) and the entire BeEF community for the great examples to draw on.
 
 * [Introduction](#introduction)
 * [API Authentication](#api-authentication)
