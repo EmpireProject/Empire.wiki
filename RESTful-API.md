@@ -346,15 +346,15 @@ curl --insecure -i https://localhost:1337/api/listeners/test?token=ks23jlvdki4fj
 
 #### Handler
 
-* **Handler** : GET /api/listeners/options
-* Description : Returns the current listener options.
+* **Handler** : GET /api/listeners/options/listener_type
+* Description : Returns the current listener options for the specified type.
 * No parameters
 
 #### Example
 
 **Request**:
 ```bash
-curl --insecure -i https://localhost:1337/api/listeners/options?token=ks23jlvdki4fj1j23w39h0h0xcuwjrqilocxd6b5
+curl --insecure -i https://localhost:1337/api/listeners/options/http?token=ks23jlvdki4fj1j23w39h0h0xcuwjrqilocxd6b5
 ```
 
 **Response**:
@@ -436,7 +436,7 @@ curl --insecure -i https://localhost:1337/api/listeners/options?token=ks23jlvdki
 
 #### Handler
 
-* **Handler** : POST /api/listeners/options
+* **Handler** : POST /api/listeners/listener_type
 * Description : Creates a listener with the specified parameters.
 * Parameters (none required) :
   * Name    : name for the listener
@@ -446,7 +446,7 @@ curl --insecure -i https://localhost:1337/api/listeners/options?token=ks23jlvdki
 
 **Request**:
 ```bash
-curl --insecure -i -H "Content-Type: application/json" https://localhost:1337/api/listeners?token=ks23jlvdki4fj1j23w39h0h0xcuwjrqilocxd6b5 -X POST -d '{"Name":"testing"}'
+curl --insecure -i -H "Content-Type: application/json" https://localhost:1337/api/listeners/http?token=ks23jlvdki4fj1j23w39h0h0xcuwjrqilocxd6b5 -X POST -d '{"Name":"testing"}'
 ```
 
 **Response**:
@@ -461,7 +461,7 @@ curl --insecure -i -H "Content-Type: application/json" https://localhost:1337/ap
 
 **Request**:
 ```bash
-curl --insecure -i -H "Content-Type: application/json" https://localhost:1337/api/listeners?token=ks23jlvdki4fj1j23w39h0h0xcuwjrqilocxd6b5 -X POST -d '{"Name":"testing"}'
+curl --insecure -i -H "Content-Type: application/json" https://localhost:1337/api/listeners/http?token=ks23jlvdki4fj1j23w39h0h0xcuwjrqilocxd6b5 -X POST -d '{"Name":"testing"}'
 ```
 
 **Response**:
